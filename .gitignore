@@ -1,0 +1,5 @@
+# .pyc files
+__pycache__
+
+# .vscode
+.vscode
